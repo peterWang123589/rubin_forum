@@ -1,0 +1,17 @@
+{
+  "name": "rubin-forum",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@8.15.0",
+  "scripts": {
+    "dev:frontend": "pnpm --filter @rubin-frontend dev",
+    "dev:backend": "pnpm --filter @rubin-backend start:dev",
+    "build": "pnpm -r build",
+    "build:frontend": "pnpm --filter @rubin-frontend build",
+    "build:backend": "pnpm --filter @rubin-backend build",
+    "build:prod": "pnpm build:frontend && pnpm build:backend",
+    "start:prod": "pnpm --filter @rubin-backend start:prod",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  }
+}

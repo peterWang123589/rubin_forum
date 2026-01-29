@@ -1,0 +1,333 @@
+/**
+ * Shared prose styles for TipTap/Markdown content rendering
+ * Used by: MarkdownEditor preview, ThreadDetailPage content display
+ */
+
+.prose-content {
+  color: #f7fff5;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Paragraphs */
+.prose-content p {
+  margin: 0.5rem 0;
+}
+
+/* Headings */
+.prose-content h1,
+.prose-content h2,
+.prose-content h3,
+.prose-content h4,
+.prose-content h5,
+.prose-content h6 {
+  margin: 1rem 0 0.5rem;
+  font-weight: 600;
+}
+
+.prose-content h1 {
+  font-size: 1.75rem;
+}
+
+.prose-content h2 {
+  font-size: 1.5rem;
+}
+
+.prose-content h3 {
+  font-size: 1.25rem;
+}
+
+.prose-content h4 {
+  font-size: 1.125rem;
+}
+
+/* Lists */
+.prose-content ul,
+.prose-content ol {
+  padding-left: 1.5rem;
+  margin: 0.5rem 0;
+}
+
+.prose-content li {
+  margin: 0.25rem 0;
+}
+
+.prose-content li p {
+  margin: 0;
+}
+
+/* Task Lists */
+.prose-content ul[data-type="taskList"],
+.prose-content [data-type="taskList"] {
+  list-style: none;
+  padding: 0;
+}
+
+.prose-content [data-type="taskList"] [data-type="taskList"] {
+  padding-left: 1.5rem;
+}
+
+.prose-content [data-type="taskList"] li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+
+.prose-content [data-type="taskList"] > li > div > p:first-child {
+  margin: 0;
+}
+
+.prose-content [data-type="taskList"] > li:not(:first-child) {
+  margin-top: 0.125rem;
+}
+
+.prose-content [data-type="taskList"] > li:not(:last-child) {
+  margin-bottom: 0.125rem;
+}
+
+.prose-content
+  [data-type="taskList"]
+  [data-checked="true"]
+  > div
+  > p:first-child {
+  text-decoration: line-through;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.prose-content ul[data-type="taskList"] input[type="checkbox"] {
+  margin-top: 0.25rem;
+}
+
+/* Inline code */
+.prose-content code {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 0.125rem 0.375rem;
+  border-radius: 4px;
+  font-family: "Monaco", "Menlo", "Consolas", monospace;
+  font-size: 0.875em;
+}
+
+/* Code blocks */
+.prose-content pre {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 0.5rem 0;
+  font-family: "Monaco", "Menlo", "Consolas", monospace;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.prose-content pre code {
+  background: transparent;
+  padding: 0;
+  color: #e2e8f0;
+}
+
+/* Blockquote */
+.prose-content blockquote {
+  border-left: 3px solid rgba(255, 255, 255, 0.4);
+  padding-left: 1rem;
+  margin: 0.5rem 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-style: italic;
+}
+
+/* Text formatting */
+.prose-content strong {
+  font-weight: 700;
+}
+
+.prose-content em {
+  font-style: italic;
+}
+
+.prose-content s {
+  text-decoration: line-through;
+}
+
+/* Links */
+.prose-content a {
+  color: #7dd3fc;
+  text-decoration: underline;
+}
+
+.prose-content a:hover {
+  color: #38bdf8;
+}
+
+/* Horizontal rule */
+.prose-content hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 1rem 0;
+}
+
+/* Images */
+.prose-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 0.5rem 0;
+}
+
+/* Tables */
+.prose-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5rem 0;
+}
+
+.prose-content table td,
+.prose-content table th {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.prose-content table th {
+  background: rgba(255, 255, 255, 0.1);
+  font-weight: 600;
+}
+
+/* Highlight / Mark */
+.prose-content mark {
+  background: rgba(255, 235, 59, 0.4);
+  padding: 0 0.125rem;
+  border-radius: 2px;
+}
+
+/* Mention styling */
+.prose-content .mention {
+  background: rgba(99, 102, 241, 0.3);
+  color: #a5b4fc;
+  padding: 0.125rem 0.375rem;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* YouTube/Twitch iframes */
+.prose-content iframe {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+/* Details/Accordion - Native HTML */
+.prose-content details {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  margin: 0.5rem 0;
+}
+
+.prose-content details summary {
+  cursor: pointer;
+  font-weight: 500;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.prose-content details summary::-webkit-details-marker {
+  display: none;
+}
+
+.prose-content details summary::before {
+  content: "▶";
+  font-size: 0.625rem;
+  transition: transform 0.2s ease;
+}
+
+.prose-content details[open] summary::before {
+  transform: rotate(90deg);
+}
+
+/* Details/Accordion - TipTap Extension */
+.prose-content [data-type="details"] {
+  display: flex;
+  gap: 0.25rem;
+  margin: 1.5rem 0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0.5rem;
+  padding: 0.5rem;
+}
+
+.prose-content [data-type="details"] summary {
+  font-weight: 700;
+}
+
+.prose-content [data-type="details"] > button {
+  align-items: center;
+  background: transparent;
+  border-radius: 4px;
+  display: flex;
+  font-size: 0.625rem;
+  height: 1.25rem;
+  justify-content: center;
+  line-height: 1;
+  margin-top: 0.1rem;
+  padding: 0;
+  width: 1.25rem;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.prose-content [data-type="details"] > button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.prose-content [data-type="details"] > button:before {
+  content: "▶";
+}
+
+.prose-content [data-type="details"].is-open > button:before {
+  transform: rotate(90deg);
+}
+
+.prose-content [data-type="details"] > div {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+.prose-content
+  [data-type="details"]
+  > div
+  > [data-type="detailsContent"]
+  > :last-child {
+  margin-bottom: 0.5rem;
+}
+
+.prose-content [data-type="details"] .details {
+  margin: 0.5rem 0;
+}
+
+.prose-content summary {
+  list-style: none;
+}
+
+.prose-content summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Mathematics */
+.prose-content [data-type="block-math"] {
+  margin: 1rem 0;
+  padding: 0.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.prose-content [data-type="inline-math"] {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.125rem 0.25rem;
+  border-radius: 3px;
+}

@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@rubin-types/core": ["../../packages/types/src/index.ts"],
+      "@rubin-ui/core": ["../../packages/ui/src/index.ts"],
+      "@rubin-utils/core": ["../../packages/utils/src/index.ts"]
+    },
+    "types": ["vite/client"],
+    "moduleResolution": "bundler",
+    "noEmit": true
+  },
+  "include": ["src", "vite.config.ts"]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@rubin-utils/core",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.11"
+  },
+  "devDependencies": {
+    "vitest": "^1.2.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.3"
+  }
+}

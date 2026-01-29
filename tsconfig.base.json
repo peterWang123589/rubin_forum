@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "lib": ["ES2020", "DOM"],
+    "strict": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "baseUrl": "./",
+    "paths": {
+      "@rubin-types/*": ["packages/types/src/*"],
+      "@rubin-utils/*": ["packages/utils/src/*"],
+      "@rubin-ui/*": ["packages/ui/src/*"],
+      "@rubin-frontend/*": ["apps/frontend/src/*"],
+      "@/*": ["apps/frontend/src/*"]
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}
